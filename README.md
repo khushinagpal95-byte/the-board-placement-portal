@@ -86,3 +86,4 @@ react, react-dom, lucide-react (original) + `react-router-dom` (routing) and `zu
 (global store). Dev: vite, @vitejs/plugin-react.
 
 See **PROJECT_GUIDE.md** for a beginner-friendly walkthrough of the code.
+Project maintained as part of Front End Engineering-II (5CSE0203).
